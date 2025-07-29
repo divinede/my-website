@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #000000;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: white;
+}
+
+nav ul li a:hover{
+    color: red;
+    transition: 500ms ease-in-out;
+}
+
+.logoText{
+    color: blue;
+}
+
+
+#heroSection{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    background-color: blue;
+}
+
+.heroImage{
+    height: 25rem;
+    border-radius: 15px;
+    width: 25rem;
+}
+
+.subText{
+    margin-bottom: 1rem;
+}
+
+.heroButton{
+    color: #000000;
+    background-color:blue;
+    height: 2.5rem;
+    width: 7rem;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.heroButton:hover{
+    background-color: rgb(255, 17, 17);
+    color: #fff;
+    transition: 500ms ease-in-out;
+}
+
+.aboutDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    position: relative;
+}
+
+.aboutDiv::after{
+    content: '';
+    position: absolute;
+    height: 5px;
+    width: 0;
+    background-color: #000000;
+    bottom: -5px;
+    border-radius: 15px;
+
+}
+
+.aboutDiv:hover::after{
+    transition: 500ms ease-in-out;
+    width: 110px;
+}
+
+.aboutText{
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: red;
+}
+
+.heroTitle{
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.subText{
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.divine {
+    text-align: center;
+    color: red;
+}
+
+.aboutDivp{
+    background-color: blue;
+    height: 10vh;
+}
