@@ -1,14 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      text-decoration: none;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 100%;
+      background-position: center;
+      background-size: cover;
+    }
+
+    header {
+      background-color: black;
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+      width: 100%;
+      padding: 15px 0;
+    } 
+
+    nav {
+      background-color: transparent;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: gold;
+    }
+
+    /* Contact Section Styling */
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+      width: 90%;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+      background-color: #9f9f9f;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,1);
+    }
+
+    .input-group {
+      width: 100%;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 15px;
+      font-size: 1rem;
+      border: 1px solid #ffff00;
+      border-radius: 4px;
+      box-sizing: border-box;
+      margin-bottom: 10px;
+    }
+
+    textarea {
+      resize: none;
+      min-height: 100px;
+    }
+
+    button {
+      width: 40%;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: red;
+    }
+  </style>
 </head>
 <body>
-    <h1>Welcome to my contact Page</h1>
-    <p>Anything You need chat us us on divinetochukwu55@gmail.com</p>
-    <p>Or call us 0704197152 and 08162178410</p>
-    <h2>Thank You for your services on this webpage</h2>
+  <header>
+    <nav id="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a> 
+    </nav>
+  </header>
+
+  <div class="contact">
+    <form onsubmit="sendToWhatsApp(event)">
+      <div class="input-group">
+        <input type="text" id="name" placeholder="Your Name" required>
+      </div>
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Your Email" required>
+      </div>
+      <div class="input-group">
+        <input type="text" id="phone" placeholder="Your Phone (optional)">
+      </div>
+      <div class="input-group">
+        <textarea id="message" placeholder="Type your message..." required></textarea>
+      </div>
+      <div class="input-group">
+        <button type="submit">💬 Send to WhatsApp</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    function sendToWhatsApp(event) {
+      event.preventDefault(); // prevent form from refreshing
+
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let phone = document.getElementById("phone").value;
+      let message = document.getElementById("message").value;
+
+      // 🔴 Put your phone number here with country code (no + or 0)
+      let phoneNumber = 2347041927152;
+
+      let url = `https://wa.me/${phoneNumber}?text=Hello,%20my%20name%20is%20${name}.%0AEmail:%20${email}.%0APhone:%20${phone}.%0A${message}`;
+
+      window.open(url, "_blank").focus();
+    }
+  </script>
 </body>
 </html>
