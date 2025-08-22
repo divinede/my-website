@@ -3,10 +3,244 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Coding Services</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #0077cc;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none; /* Removes underline */
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Page Header */
+        .page-header {
+            text-align: center;
+            padding: 30px 20px;
+            background: #eef4f8;
+        }
+
+        .page-header h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #0077cc;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+        }
+
+        /* Services Section */
+        .services {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .service-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #0077cc;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card a {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #0077cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .service-card a:hover {
+            background: #005fa3;
+        }
+
+        /* Responsive Grid */
+        @media (min-width: 600px) {
+            .services {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 1200px;
+                margin: auto;
+            }
+        }
+
+        /* Mobile Nav */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                right: 20px;
+                background: #0077cc;
+                padding: 15px;
+                border-radius: 8px;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: block;
+                color: white;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0077cc;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
 </head>
 <body>
-    <h1>OUR SERVICES IS TO TELL US WHAT YOU WANT</h1>
-    <p>We are here to teach people and make them understand coding, building website and this is services to you</p>
+    <header>
+        <h1>Divine Portfolio</h1>
+        <div class="menu-btn" id="menuBtn">&#9776;</div>
+        <nav>
+            <ul id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h2>Our Coding Services</h2>
+        <p>Providing high-quality development solutions to bring your ideas to life.</p>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="Web Development">
+            <h3>Web Development</h3>
+            <p>We build responsive, user-friendly websites using HTML, CSS, JavaScript, and frameworks like React.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="Backend Development">
+            <h3>Backend Development</h3>
+            <p>Secure and scalable back-end solutions with Node.js, Express, and databases like MySQL & MongoDB.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="API Integration">
+            <h3>API Integration</h3>
+            <p>Connect your systems and apps seamlessly with powerful API development and integration services.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="UI/UX Design">
+            <h3>UI/UX Design</h3>
+            <p>Create intuitive and visually appealing designs that enhance user experience and engagement.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="Code Debugging">
+            <h3>Code Debugging</h3>
+            <p>Identify and fix bugs in your code to improve performance and security of your applications.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+
+        <div class="service-card">
+            <img src="https://via.placeholder.com/300x200" alt="Full-Stack Development">
+            <h3>Full-Stack Development</h3>
+            <p>End-to-end web solutions from front-end to back-end for complete product development.</p>
+            <a href="contact.html">Hire Me</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Divine Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
 </body>
 </html>

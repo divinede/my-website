@@ -6,7 +6,14 @@
 
 body {
     font-family: sans-serif;
+    overflow-x: hidden;
+    /* Default = Phone */
+
+  font-size: 16px;
+  margin: 10px;
 }
+
+
 
 header{
     display: flex;
@@ -52,7 +59,7 @@ nav ul li a:hover{
 .heroImage{
     height: 25rem;
     border-radius: 15px;
-    width: 25rem;
+    width: 30rem;
 }
 
 .subText{
@@ -96,6 +103,11 @@ nav ul li a:hover{
 
 }
 
+.menu-btn,
+.close-btn {
+    display: none;
+}
+
 .aboutDiv:hover::after{
     transition: 500ms ease-in-out;
     width: 110px;
@@ -114,6 +126,7 @@ nav ul li a:hover{
 
 .subText{
     color: #fff;
+    /* margin-bottom: 50px; */
     font-size: 1.2rem;
 }
 
@@ -126,3 +139,68 @@ nav ul li a:hover{
     background-color: blue;
     height: 10vh;
 }
+
+@media (max-width: 768px) {
+  .menu-btn,
+  .close-btn {
+    color: white;
+    cursor: pointer;
+    display: block;
+}  
+
+.subText {
+    display: block;
+}
+
+#heroSection {
+    flex-direction: column;
+}
+
+.heroButton button {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    position: absolute;
+    top: 100%;
+}
+
+.menu-btn span {
+    right: 0;
+}
+
+.active {
+    position: relative;
+    display: grid;
+}
+
+}
+
+.container {
+  width: 100%; /* not 500px */
+  padding: 10px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 100%; /* full width on phone */
+}
+
+@media (min-width: 768px) {
+  .card {
+    flex: 1 1 50%; /* two per row on tablet */
+  }
+}
+
+

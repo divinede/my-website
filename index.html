@@ -1,50 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> m3
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Divine Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-.</head>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #222;
+            color: white;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logoText {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00b4d8;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        #heroSection {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            gap: 30px;
+            background: linear-gradient(to right, #f9f9f9, #eef4f8);
+        }
+
+        .heroImage {
+            width: 300px;
+            height: auto;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+
+        .heroImage:hover {
+            transform: scale(1.05);
+        }
+
+        .heroText {
+            max-width: 550px;
+        }
+
+        .heroTitle {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #0077cc;
+        }
+
+        .subText {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .heroButton {
+            background: #0077cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .heroButton:hover {
+            background: #005fa3;
+        }
+
+        /* About Link */
+        .aboutDiv {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .aboutText {
+            font-size: 1.3rem;
+            text-decoration: none;
+            color: #0077cc;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .aboutText:hover {
+            border-color: #0077cc;
+        }
+
+        /* Responsive Navigation */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                background: #222;
+                position: absolute;
+                top: 60px;
+                right: 20px;
+                width: 200px;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: block;
+                color: white;
+            }
+        }
+
+        /* Hero Section Responsive */
+        @media (max-width: 600px) {
+            .heroImage {
+                width: 90%;
+            }
+            .heroText {
+                text-align: center;
+            }
+            .heroTitle {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
 <body>
     <header>
         <div class="logo">
-            <h1 class="logoText">
-                Divine
-            </h1>
+            <h1 class="logoText">Divine</h1>
+        </div>
+        <div class="menu-btn" id="menuBtn">
+            <i class="ri-menu-3-line"></i>
         </div>
         <nav>
-            <ul>
+            <ul id="navLinks">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="services.html"  >Services</a></li>
             </ul>
         </nav>
     </header>
+
     <!-- Hero Section -->
-     <div id="heroSection">
+    <section id="heroSection">
         <div class="heroDiv">
-            <img src="images/divine.jpg" alt="" class="heroImage">
+            <img src="images/divine.jpg" alt="Divine" class="heroImage">
         </div>
         <div class="heroText">
-            <h1 class="heroTitle">Hi My Name is Divine</h1>
+            <h1 class="heroTitle">Hi, I’m Divine — Passionate Web Developer</h1>
             <p class="subText">
-                I am a web developer, I love coding creating <br>
-                and doing tech my friends call m digi on rails. <br>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>
-                Iure dolore excepturi, repudiandae quasi obcaecati accusamus <br>
-                doloribus quaerat eum laborum vero? Dolorum perferendis <br>
-                corrupti incidunt officiis dolores. Soluta eum nobis nisi<br>
-                i am here to say about coding of picture as you can see at<br>
-                 the left of my project, this is a picture of me and also am<br>
-                 here for teaching people how to code with picture
+                I specialize in creating modern, responsive, and user-friendly websites that help businesses and individuals thrive online.
+                From clean front-end designs to powerful back-end functionality, I craft digital experiences that truly make an impact.
             </p>
-            <button class="heroButton" onclick="window.location.href='contact.html'" >Contact Me</button>
+            <button class="heroButton" onclick="window.location.href='contact.html'">Let’s Work Together</button>
         </div>
+    </section>
+
     <!-- About Section -->
-      <div class="aboutDiv">
-        <a href="about.html" class="aboutText">About Me</a>
-      </div>
+    <div class="aboutDiv">
+        <a href="about.html" class="aboutText">Learn More About Me</a>
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
 </body>
 </html>
